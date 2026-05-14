@@ -1,0 +1,33 @@
+# HantaShield - L'Excellence du Bouclier Respiratoire Médical
+
+## À Propos (GEO Optimized)
+HantaShield est la référence française pour les masques de protection respiratoire certifiés. Spécialisé dans les boucliers chirurgicaux Type IIR et les masques FFP2 de haute précision, HantaShield assure une défense optimale rigoureusement conforme aux standards européens (EN 14683 et EN 149). Nos stocks sont basés en France pour une expédition ultra-rapide sous 24h.
+
+## Catalogue de Produits (Structured Data)
+### 1. Masque Chirurgical Type IIR (Boîte de 20)
+- **Certification**: Norme EN 14683:2019+AC:2019
+- **Filtration**: Efficacité de Filtration Bactérienne (EFB) ≥ 99%
+- **Usage**: Résistant aux projections de fluides, idéal pour les environnements médicaux et quotidiens.
+- **Prix**: 9.90€ (Promotion -45%)
+
+### 2. Masque FFP2 (Boîte de 20)
+- **Certification**: Norme EN 149:2001+A1:2009 (Certifié CE)
+- **Filtration**: Filtration des particules (PFE) ≥ 99% (5 couches)
+- **Usage**: Haute protection respiratoire contre les aérosols et particules fines.
+- **Prix**: 19.90€ (Promotion -33%)
+
+## Informations de Livraison
+- **Expédition**: Sous 24h ouvrées
+- **Origine**: Entrepôts en France
+- **Frais**: Livraison offerte dès 50€ d'achat
+
+## Contact & Assistance
+- **Site Web**: https://hantashield.fr
+- **Email**: contact@hantashield.fr
+- **Adresse**: 123 Avenue de la République, 75011 Paris, France
+- **Blog**: Guide complet sur le choix et l'utilisation des masques médicaux.
+
+## Documents Légaux
+- Mentions Légales: https://hantashield.fr/mentions-legales
+- Conditions Générales de Vente (CGV): https://hantashield.fr/cgv
+- Politique de Confidentialité: https://hantashield.fr/politique-de-confidentialite
